@@ -30,8 +30,7 @@
 | Unit 5 | Q5.1, Q5.2 | ✅ |
 
 ## 📂 Repository Structure
-
-🐍 Python-Practical/
+ Python-Practical/
 │
 ├── 📄 README.md
 │
